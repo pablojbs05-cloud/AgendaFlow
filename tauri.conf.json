@@ -1,0 +1,4 @@
+{"productName":"AgendaFlow","version":"0.3.0","identifier":"io.github.agendaflow",
+"build":{"frontendDist":"../app"},
+"app":{"windows":[{"title":"AgendaFlow","width":1200,"height":800,"dragDropEnabled":false}]},
+"bundle":{"active":true,"targets":["nsis"],"icon":["icons/icon.ico"]}}
